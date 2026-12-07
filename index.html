@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | IT Student & Aspiring Developer</title>
+<meta name="description" content="Portfolio of Your Name, an Information Technology student passionate about web development.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+<nav class="navbar navbar-expand-lg sticky-top site-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-3" href="#home">
+      <span class="logo-mark">Y.</span><span class="brand-text">Portfolio.</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch colour theme"><i class="bi bi-moon-stars"></i></button>
+        <a class="btn btn-outline-gold" href="#contact">Let’s Talk <i class="bi bi-arrow-up-right"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="status-chip"><span class="dot"></span>IT Student · Aspiring Developer</span>
+        <p class="kicker mt-5 mb-2">Hello, I’m</p>
+        <h1 class="hero-name">Charise Faunillan<span class="gold">.</span></h1>
+        <h2 class="hero-sub">Building ideas into <em class="serif-italic">digital experiences.</em></h2>
+        <p class="hero-text">I am an Information Technology student passionate about web development, software solutions, and technology. I enjoy turning ideas into functional and meaningful digital experiences.</p>
+        <a class="btn btn-gold btn-lg" href="#projects">Explore My Work <i class="bi bi-arrow-up-right ms-2"></i></a>
+        <div class="socials d-flex align-items-center gap-4 mt-5">
+          <a href="https://www.facebook.com/charise.faunillan.16" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://github.com/chgafaunillancoc-cloud" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/charise-garces-faunillan-669a40454/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <span class="rule"></span><span class="label-sm">Connect with me</span>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <figure class="portrait-wrap mb-0">
+          <div class="portrait-frame">
+            <div class="portrait-fallback">Y.</div>
+            <img src="images/profile.jpg" alt="Portrait of Your Name" onerror="this.remove()">
+          </div>
+          <div class="float-card">
+            <i class="bi bi-code-slash"></i>
+            <div><strong>Creative Developer</strong><small>Learning · Building · Growing</small></div>
+          </div>
+          <figcaption class="label-sm mt-3 d-flex justify-content-between"><span>01 / The creative mind</span><i class="bi bi-stars gold"></i></figcaption>
+        </figure>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint label-sm">Scroll to discover <i class="bi bi-arrow-down"></i></a>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2 class="section-title">About <em class="serif-italic">me</em></h2>
+          <p class="text-muted-2">I’m a student who loves building things for the web. I started with simple pages and now work on full projects with databases, APIs, and clean interfaces.</p>
+          <p class="text-muted-2">I’m looking for internships and entry-level roles where I can learn from a team and contribute from day one.</p>
+        </div>
+        <div class="col-lg-6">
+          <dl class="facts">
+            <div><dt>Location</dt><dd>Your City, Country</dd></div>
+            <div><dt>Studying</dt><dd>BS Information Technology</dd></div>
+            <div><dt>Focus</dt><dd>Web development</dd></div>
+            <div><dt>Status</dt><dd>Open to internships</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">My <em class="serif-italic">skills</em></h2>
+      <div class="row g-4 mt-1">
+        <div class="col-sm-6 col-lg-3"><div class="panel h-100"><i class="bi bi-filetype-html"></i><h3>Frontend</h3><p>HTML, CSS, JavaScript, Bootstrap</p></div></div>
+        <div class="col-sm-6 col-lg-3"><div class="panel h-100"><i class="bi bi-server"></i><h3>Backend</h3><p>PHP, Node.js, REST APIs</p></div></div>
+        <div class="col-sm-6 col-lg-3"><div class="panel h-100"><i class="bi bi-database"></i><h3>Database</h3><p>MySQL, MongoDB</p></div></div>
+        <div class="col-sm-6 col-lg-3"><div class="panel h-100"><i class="bi bi-tools"></i><h3>Tools</h3><p>Git, GitHub, VS Code, XAMPP</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Selected <em class="serif-italic">projects</em></h2>
+      <div class="row g-4 mt-1">
+        <div class="col-md-6 col-lg-4">
+          <article class="panel project h-100">
+            <span class="label-sm">2026</span>
+            <h3>Inventory Tracker</h3>
+            <p>A web app that helps small shops track stock in real time.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+            <div class="links"><a href="#">Live site <i class="bi bi-arrow-up-right"></i></a><a href="#">Source <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="panel project h-100">
+            <span class="label-sm">2025</span>
+            <h3>Study Planner</h3>
+            <p>A mobile-friendly planner that turns deadlines into a daily to-do list.</p>
+            <div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+            <div class="links"><a href="#">Live site <i class="bi bi-arrow-up-right"></i></a><a href="#">Source <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="panel project h-100">
+            <span class="label-sm">2025</span>
+            <h3>School Portal</h3>
+            <p>A login system where students view schedules and grades.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+            <div class="links"><a href="#">Live site <i class="bi bi-arrow-up-right"></i></a><a href="#">Source <i class="bi bi-arrow-up-right"></i></a></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">My <em class="serif-italic">education</em></h2>
+      <ol class="timeline list-unstyled mt-4 mb-0">
+        <li><span class="label-sm">2026 – Present</span><h3>BS in Information Technology</h3><p>PHINMA Cagayan De oro, Cagayan De oro. Focus on web development and databases.</p></li>
+        <li><span class="label-sm">2021 – 2026</span><h3>Senior High School, HUMMS</h3><p>LUMBIA NATIONAL HIGH SCHOOL, Cagayan De oro. Graduated with honors.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h2 class="section-title">Let’s <em class="serif-italic">talk</em></h2>
+          <p class="text-muted-2">Have an internship, project, or question? Send a message and I’ll reply within a day.</p>
+          <p class="mb-0"><a class="gold-link" href="mailto:you@example.com">chga.faunillan.coc@phinmaed.com</a></p>
+        </div>
+        <div class="col-lg-7">
+          <form id="contactForm" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label for="name" class="form-label">Your name</label><input type="text" class="form-control" id="name" required><div class="invalid-feedback">Enter your name.</div></div>
+              <div class="col-md-6"><label for="email" class="form-label">Your email</label><input type="email" class="form-control" id="email" required><div class="invalid-feedback">Enter a valid email address.</div></div>
+              <div class="col-12"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" rows="5" required></textarea><div class="invalid-feedback">Write a short message.</div></div>
+              <div class="col-12"><button class="btn btn-gold" type="submit">Send message <i class="bi bi-arrow-up-right ms-2"></i></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container d-flex justify-content-between flex-wrap gap-2">
+    <span>© <span id="year">2026</span> Your Name. All rights reserved.</span>
+    <span>Built with HTML, CSS, JavaScript, and Bootstrap.</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
